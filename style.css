@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Zalando+Sans:wght@400,500&display=swap");
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: "Zalando Sans", sans-serif;
+  background: #ededed;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+}
+.quiz {
+  max-width: 660px;
+  width: 550px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  & p {
+    line-height: 1.5;
+  }
+  & > * {
+    margin-bottom: 16px;
+  }
+}
+.quiz__form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  & label {
+    height: 50px;
+    background: #eee;
+    padding: 16px;
+    border-radius: 8px;
+  }
+}
+label:has(input[type="radio"]:checked) {
+  border: 1px solid rgba(255, 145, 0, 0.685);
+}
+button[type="submit"] {
+  padding: 8px 32px;
+  border: 0;
+  border-radius: 4px;
+  outline: 0;
+  width: fit-content;
+  margin-left: auto;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 500;
+  background-color: #aec;
+  cursor: pointer;
+}
